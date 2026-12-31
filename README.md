@@ -22,7 +22,7 @@ and see how much I've improved.
 
 | No. | Project | Technologies | Status |
 | --- | ------- | ------------ | ------ |
-| 01 | [Profile Card](./projects/01-profile-card/) | HTML, CSS | V1 Completed |
+| 01 | [Profile Card](./Projects/01-Profile%20Card/) | HTML, CSS | V1 Completed |
 
 ## How I Practise
 
