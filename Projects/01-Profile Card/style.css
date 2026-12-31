@@ -6,18 +6,21 @@ body{
     display: block;
     background-color: #FFF;
     width: 350px;
-    border-radius: 16px;
-    border-color: red;
+    border-radius: 16px;   
     bottom: 10px offset red;
     align-content: center;
     margin-left: auto;
     margin-right: auto;
-    /* margin-top: auto; */
+    margin-top: 12px;
     margin-bottom: auto;
-    box-shadow: 5px 5px 5px 2px rgba(0 0 0/ 0.4);
-    padding: auto;
-
+    transition: box-shadow .2s ease-in, margin-top .2s ease-in;
 }   
+
+.profile:hover{
+        box-shadow: 5px 5px 5px 2px rgba(0 0 0/ 0.4);
+        margin-top: 8px;
+
+}
 
 
 
@@ -27,12 +30,30 @@ body{
     width: 120px;
     /* vertical-align: middle; */
     display: block;
-    margin-left: auto;
-    margin-right: auto;
-    
+    margin: auto;
+    padding: 8px;
 }
 
-.text{
+.name{
+    color: #0F172A;
+    font-size: 17px;
+    font-family: "Arial";
+    text-align: left;
+    word-wrap: break-word;
+    padding-left: 10px;
+    padding-right: 10px ;
+}
+.description{
+    color : #475569;
+    font-size: 17px;
+    font-family: "Arial";
+    text-align: left;
+    word-wrap: break-word;
+    padding-left: 10px;
+    padding-right: 10px ;
+}
+.designation{
+    color: #2563EB;
     font-size: 17px;
     font-family: "Arial";
     text-align: left;
@@ -40,30 +61,40 @@ body{
     padding-left: 10px;
 }
 
-.skill{
+.skills{
+    background-color: #DBEAFE;
     font-size: 17px;
     font-family: "Arial";
     text-align: left;
     word-wrap: break-word;
-    padding: auto;
+    padding: 2px;
     margin-left: 10px;
+    margin-right: 10px;
+    border-radius: 8px;
 }
+
+.skill{
+    color: #1E40AF;
+}
+
 
 .buttons{
     display: block;
     align-items:normal;
     padding-left: 10px;
+    margin-top: 8px;
+    margin-bottom: 8px;
 }
 
 .button{
     background-color: #2563EB;
+    color: #FFFFFF;
     width: 100px;
     height: 30px;
     border: none;
     margin-right: 8px;
     border-radius: 12px;
     align-content: center;
-    padding: auto;
     transition: background-color 0.55s;
 }
 
