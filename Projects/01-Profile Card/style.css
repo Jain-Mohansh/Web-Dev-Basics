@@ -1,14 +1,23 @@
 body {
   background: linear-gradient(to top, #f1f5f9, #dbeafe);
+  justify-content: center;
+  align-items: center;
+  align-content: center;
+  margin: 0;
+}
+
+div {
+  font-family: Arial, Helvetica, sans-serif;
 }
 
 .main {
-  height: 100dvh;
+  min-height: 100dvh;
   justify-content: center;
   align-content: center;
 }
 
 .profile {
+  box-sizing: border-box;
   display: flex;
   flex-direction: column;
   justify-content: center;
@@ -32,7 +41,7 @@ body {
 .profile:hover {
   box-shadow: 5px 5px 5px 2px rgba(15, 23, 42, 0.2);
   transform: translatey(-8px);
- }
+}
 
 .image {
   border: 3px solid #60a5fa;
@@ -43,20 +52,23 @@ body {
   display: block;
   margin: 8px;
   padding: 4px;
-  transition: border 0.15s ease-in-out, transform 0.15s ease-in;
+  transition:
+    border 0.15s ease-in-out,
+    transform 0.15s ease-in;
+  
+  object-fit: cover;
 }
 
 .image:hover {
   border: 3px solid #2563eb;
-  transform: scale(105%)
+  transform: scale(105%);
 }
 
 .name {
   color: #0f172a;
   font-size: 32px;
   font-weight: 700;
-  font-family: "Arial";
-  text-align: left;
+  text-align: center;
   word-wrap: break-word;
   padding-left: 10px;
   padding-right: 10px;
@@ -65,21 +77,23 @@ body {
   color: #2563eb;
   font-size: 18px;
   font-weight: 600;
-  font-family: "Arial";
-  text-align: left;
+  text-align: center;
   word-wrap: break-word;
   padding-left: 10px;
 }
 
 .description {
+  text-align: center; 
   color: #475569;
   font-size: 16px;
-  font-family: "arial";
-  text-align: left;
+  text-align: center;
   word-wrap: break-word;
   padding-left: 10px;
   padding-right: 10px;
   line-height: 1.6;
+  word-spacing: normal;
+
+
 }
 
 .skill-box {
@@ -87,29 +101,28 @@ body {
   flex-direction: row;
   justify-content: center;
   align-content: center;
-  width: 350px;
-  margin: 4px;
+  flex-wrap: wrap;
 }
 
 .skill {
   display: flex;
-  justify-content: center;
+  justify-content: space-evenly;
   align-items: center;
   color: #1e40af;
   background-color: #dbeafe;
   font-size: 14px;
-  font-family: "Arial";
+  /* font-family: "Arial"; */
   border-radius: 50px;
-  width: 100px;
+  width: 50px;
+  margin: 4px;
   height: 30px;
-  margin: 8px;
-  gap: 8px;
   padding: 8px 16px;
   transition:
     color 0.2s ease-out,
     background-color 0.2s ease-in,
     transform 0.2s ease-in;
-  cursor: pointer;
+  
+  flex-shrink: 1;
 }
 
 .skill:hover {
@@ -119,30 +132,35 @@ body {
 }
 
 .buttons {
-  display: block;
-  align-items: normal;
-  padding-left: 10px;
-  margin-top: 8px;
-  margin-bottom: 8px;
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+
 }
 
-.btn{
+.btn {
+  justify-content: center;
+  align-items: center;
+  display: flex;
+  flex-wrap: wrap;
+  text-align: center;
   background-color: #2563eb;
   color: #ffffff;
   font-size: 15px;
   font-weight: 600;
-  padding:10px 20px;
-  gap: 10px;
-  width: 100px;
-  height: 33px;
-  max-height: 44px;
+  padding: 10px 20px;
+  margin: 4px 8px;
+  min-height: 44px;
   border: none;
   border-radius: 12px;
   text-decoration: none;
   align-content: center;
-  transition: background-color 0.55s, transform 0.1s ease-in-out;
+  transition:
+    background-color 0.55s,
+    transform 0.1s ease-in-out;;
   cursor: pointer;
-
+  box-sizing: border-box;
+  flex: 1;
 }
 
 .btn:hover {
@@ -151,12 +169,14 @@ body {
 
 .btn:active {
   background-color: #1e40af;
-  transform: scale(97%);
+  transform: scale(98%);
 }
 
-.btn:focus-visible{
-    outline: 2px solid #1E3A8A;
-    outline-offset: 1px;
+.btn:focus-visible {
+  outline: 2px solid #1e3a8a;
+  outline-offset: 1px;
 }
 
-
+#contact{
+  white-space: pre;
+}
